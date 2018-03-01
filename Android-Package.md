@@ -1,6 +1,3 @@
-# Welcome to the MaddogUtilities wiki!
-This library have a lot of functions that save time codification.
-
 ### Checkers:
 
 **isAppInstalled(boolean packageName)**
@@ -9,11 +6,11 @@ Check if an application with this packageName are installed.
 
 `boolean isFBInstalled = Checkers.isAppInstalled("com.facebook.katana");`
 
-**boolean isInternetAvailable(Context context)**
+**boolean isInternetInWifiOrData(Context context)**
 
 Check if internet connection is available
 
-`boolean isConnected = Checkers.isInternetAvailable(getApplicationContext);`
+`boolean isConnected = Checkers.isInternetInWifiOrData(getApplicationContext);`
 
 
 ### Colors:
